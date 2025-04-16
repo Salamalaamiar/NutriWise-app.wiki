@@ -67,7 +67,7 @@ Welcome to the NutriWise-app wiki!
 4. If tests pass, merge it back into `dev`
 5. After validation, merge `dev` into `main` through a `release/` branch
 
-###  Versioning (Semantic Versioning - SemVer)
+###  Versioning :
 
 - `v1.0.0`: First complete functional release
 - `v1.1.0`: New feature added
