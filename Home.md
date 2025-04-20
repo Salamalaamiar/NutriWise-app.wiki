@@ -48,28 +48,46 @@ Welcome to the NutriWise-app wiki!
 ---
 
 ## 6. Git Branch and Version Management Plan
-### Branch Structure
 
-| Branch         | Description                                          |
-|----------------|------------------------------------------------------|
-| `main`         | Stable production-ready code                         |
-| `dev`          | Main development branch                              |
-| `feature`      | Feature development branches                         |
-| `test`         | Testing new features before merging                  |
-| `release`      | Preparing stable versions for deployment             |
-| `bugfix`       | Emergency fixes directly in production               |
+#  Branches and Workflow
 
-###  Feature Development Flow
 
-1. Create `feature/feature-name` branch from `dev`
-2. Implement the feature with frequent commits
-3. Test it in a `test/feature-name` branch
-4. If tests pass, merge it back into `dev`
-5. After validation, merge `dev` into `main` through a `release/` branch
+## Branch Structure
 
-###  Versioning :
+### 1. **main**
+- This is the production-ready branch.
+- It contains the **latest stable version** of the application.
+- Only tested and validated code gets merged into this branch.
 
-- `v1.0.0`: First complete functional release
-- `v1.1.0`: New feature added
-- `v1.1.1`: Minor fix or patch
+### 2. **dev**
+- This is the main development branch.
+- All feature work and updates are merged here first before testing and pushing to `main`.
+
+---
+
+## Developer Branches
+
+Inside the `dev` branch, we maintain two separate branches for individual developers to work independently:
+
+- `devOumaima` – Branch used by **Oumaima** for her development tasks.
+- `devSalama` – Branch used by **Salama** for her development tasks.
+
+> Developers push their changes to their respective branches, and once stable, merge into the `dev` branch.
+
+---
+
+## Test Branch
+
+- Branch: `test`
+- Purpose: To test functions, methods, and **integrated features** before merging into the `main` branch.
+- Acts as a staging area for quality assurance.
+
+---
+
+
+
+
+
+
+
 
