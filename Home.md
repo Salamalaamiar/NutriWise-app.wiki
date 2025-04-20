@@ -50,7 +50,7 @@
 
 ## 6. Git Branch and Version Management Plan
 
-### 🌿 Branches and Workflow
+###  Branches and Workflow
 
 #### 1. **main**
 - This is the **production-ready** branch  
@@ -63,7 +63,7 @@
 
 ---
 
-### 👥 Developer Branches
+###  Developer Branches
 
 Within the `dev` branch, we maintain two separate branches for individual developers:
 
@@ -74,7 +74,7 @@ Within the `dev` branch, we maintain two separate branches for individual develo
 
 ---
 
-### 🧪 Test Branch
+###  Test Branch
 
 - Branch: `test`  
 - Purpose: To test methods, functions, and integrated features before merging into the `main` branch  
@@ -82,7 +82,7 @@ Within the `dev` branch, we maintain two separate branches for individual develo
 
 ---
 
-### 🛠️ Feature Branches (Optional)
+###  Feature Branches (Optional)
 
 We may create feature branches using the naming convention:
 
